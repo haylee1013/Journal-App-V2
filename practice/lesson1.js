@@ -1,9 +1,17 @@
-const title = "My First day";
-let mood = 3;
-const isFavorite = true;
+const entry = {
+     title : "My First day",
+     mood : 3,
+     isFavorite : true,
+}
 
-console.log(title);
-console.log(mood);
+const entry2 = {
+    title: "My second day",
+    mood:3,
+}
+console.log(entry.title);
+console.log(entry.mood);
 
-mood = 4;
-console.log(mood);
+
+console.log(entry.mood);
+console.log(entry2);
+console.log(entry2.weather);
